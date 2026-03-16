@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Drunkard Files Gallery</title>
+
+<style>
+
+body{
+    font-family:'Times New Roman', Times, serif;
+    margin:0;
+    background:linear-gradient(135deg,#8A0303,#2b0000);
+}
+
+/* Navigation Bar */
+
+.navbar{
+    background:#3b0d0d;
+    padding:10px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.6);
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    padding:8px 16px;
+    border-radius:6px;
+    transition:background 0.2s;
+}
+
+.navbar a:hover{
+    background:#8A0303;
+}
+
+/* Title */
+
+h1{
+    text-align:center;
+    background:#501717;
+    color:white;
+    padding:20px;
+    margin:0;
+    letter-spacing:2px;
+}
+
+/* Gallery Grid */
+
+.gallery{
+    width:85%;
+    margin:auto;
+    padding:30px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+/* Card Style */
+
+.card{
+    background:#603939;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 6px 12px rgba(0,0,0,0.5);
+    transition:transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 20px rgba(0,0,0,0.7);
+}
+
+/* Images */
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* Name */
+
+.name{
+    background:#501717;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+<a href="index.html">Home</a>
+</div>
+
+<h1>The Drunkard Files</h1>
+
+<div class="gallery">
+
+<a href="brian.html">
+<div class="card">
+<img src="image/bri.jpg">
+<div class="name">Brian Babsa-ay</div>
+</div>
+</a>
+
+<a href="pedro.html">
+<div class="card">
+<img src="image/pedro.jpg">
+<div class="name">Pedro Galo Consolacion</div>
+</div>
+</a>
+
+<a href="manase.html">
+<div class="card">
+<img src="image/manase.jpg">
+<div class="name">Manasseh La-ongan</div>
+</div>
+</a>
+
+<a href="dindo.html">
+<div class="card">
+<img src="image/alamam.jpg">
+<div class="name">Dindo Alamam</div>
+</div>
+</a>
+
+<a href="tyler.html">
+<div class="card">
+<img src="image/dark.jpg">
+<div class="name">Tyler Cumti</div>
+</div>
+</a>
+
+<a href="renz.html">
+<div class="card">
+<img src="image/renz.jpg">
+<div class="name">Renz Cumti</div>
+</div>
+</a>
+
+<a href="cj.html">
+<div class="card">
+<img src="image/cj.jpg">
+<div class="name">Cj Bay-an</div>
+</div>
+</a>
+
+</div>
+
+</body>
+</html>
